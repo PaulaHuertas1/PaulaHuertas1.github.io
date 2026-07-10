@@ -3,173 +3,144 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Paula Huertas — Business Intelligence & Sales Force Effectiveness</title>
-<meta name="description" content="Portafolio de Paula Huertas: analítica comercial, Business Intelligence y efectividad de fuerza de ventas.">
+<title>Paula Huertas — Business Intelligence & Analítica Comercial</title>
+<meta name="description" content="Portafolio de Paula Huertas: analítica comercial, Business Intelligence y efectividad de fuerza de ventas. Bogotá, Colombia.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink: #0F151E;
-    --panel: #171F2B;
-    --panel-2: #1E2836;
-    --line: #2A3546;
-    --paper: #EDEFF2;
-    --muted: #8B95A5;
-    --amber: #E3A857;
-    --teal: #4FD1C5;
-    --radius: 2px;
+    --ink:#0F151E; --panel:#171F2B; --panel-2:#1E2836; --line:#2A3546;
+    --paper:#EDEFF2; --muted:#8B95A5; --amber:#E3A857; --teal:#4FD1C5; --radius:2px;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
   html{scroll-behavior:smooth;}
-  body{
-    background:var(--ink);
-    color:var(--paper);
-    font-family:'Inter',sans-serif;
-    line-height:1.6;
-    overflow-x:hidden;
-  }
-  a{color:inherit;text-decoration:none;}
+  body{background:var(--ink); color:var(--paper); font-family:'Inter',sans-serif; line-height:1.6; overflow-x:hidden;}
+  a{color:inherit; text-decoration:none;}
   .mono{font-family:'IBM Plex Mono',monospace;}
+  ul{list-style:none;}
 
-  /* Background territory grid */
   .grid-bg{
     position:fixed; inset:0; z-index:-1;
     background-image:
-      radial-gradient(circle at 18% 28%, rgba(227,168,87,0.10), transparent 40%),
-      radial-gradient(circle at 82% 68%, rgba(79,209,197,0.08), transparent 40%),
+      radial-gradient(circle at 18% 20%, rgba(227,168,87,0.10), transparent 40%),
+      radial-gradient(circle at 82% 70%, rgba(79,209,197,0.08), transparent 40%),
       linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
       linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
-    background-size: auto, auto, 42px 42px, 42px 42px;
+    background-size:auto,auto,42px 42px,42px 42px;
   }
 
   header{
-    position:sticky; top:0; z-index:50;
-    display:flex; justify-content:space-between; align-items:center;
-    padding:22px 6vw;
-    background:rgba(15,21,30,0.85);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
+    position:sticky; top:0; z-index:50; display:flex; justify-content:space-between; align-items:center;
+    padding:20px 6vw; background:rgba(15,21,30,0.85); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);
   }
-  .logo{font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem; letter-spacing:0.02em;}
+  .logo{font-family:'Fraunces',serif; font-weight:600; font-size:1.05rem;}
   .logo span{color:var(--amber);}
-  nav{display:flex; gap:2.2rem;}
-  nav a{font-size:0.85rem; color:var(--muted); font-weight:500; transition:color .2s;}
+  nav{display:flex; gap:1.8rem;}
+  nav a{font-size:0.82rem; color:var(--muted); font-weight:500; transition:color .2s;}
   nav a:hover{color:var(--paper);}
-  .nav-toggle{display:none;}
+  .header-links{display:flex; gap:1rem; align-items:center;}
+  .header-links a{font-size:0.8rem; color:var(--muted);}
+  .header-links a:hover{color:var(--amber);}
 
-  section{padding:7rem 6vw;}
+  section{padding:6.5rem 6vw;}
   .max{max-width:1180px; margin:0 auto;}
-
-  /* HERO */
-  .hero{
-    min-height:92vh; display:flex; flex-direction:column; justify-content:center;
-    padding-top:8rem;
-    position:relative;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.14em;
-    color:var(--amber); text-transform:uppercase; margin-bottom:1.6rem;
-    display:flex; align-items:center; gap:0.7rem;
-  }
-  .eyebrow::before{content:""; width:26px; height:1px; background:var(--amber); display:inline-block;}
-  h1{
-    font-family:'Fraunces',serif; font-weight:600; font-size:clamp(2.4rem, 6vw, 4.6rem);
-    line-height:1.05; max-width:16ch; letter-spacing:-0.01em;
-  }
-  h1 em{font-style:italic; color:var(--teal); font-weight:500;}
-  .hero-sub{
-    max-width:52ch; color:var(--muted); font-size:1.08rem; margin-top:1.8rem;
-  }
-  .hero-cta{display:flex; gap:1rem; margin-top:2.6rem; flex-wrap:wrap;}
-  .btn{
-    padding:0.85rem 1.6rem; font-size:0.88rem; font-weight:600;
-    border-radius:var(--radius); border:1px solid var(--line);
-    transition:all .2s;
-  }
-  .btn-primary{background:var(--amber); color:var(--ink); border-color:var(--amber);}
-  .btn-primary:hover{background:#f0bb74;}
-  .btn-ghost:hover{border-color:var(--paper);}
-
-  .coverage-stats{
-    margin-top:5rem; display:grid; grid-template-columns:repeat(4,1fr); gap:0;
-    border-top:1px solid var(--line);
-  }
-  .stat{padding:1.6rem 1.6rem 0 0; border-right:1px solid var(--line);}
-  .stat:last-child{border-right:none;}
-  .stat .num{font-family:'Fraunces',serif; font-size:2.1rem; color:var(--paper);}
-  .stat .label{font-size:0.78rem; color:var(--muted); margin-top:0.3rem;}
-
-  /* SECTION HEADER PATTERN */
   .sec-head{display:flex; align-items:baseline; gap:1.2rem; margin-bottom:3rem; flex-wrap:wrap;}
   .sec-tag{font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--muted); letter-spacing:0.1em;}
   .sec-head h2{font-family:'Fraunces',serif; font-size:clamp(1.7rem,3vw,2.4rem); font-weight:600;}
 
-  /* SERVICIOS */
-  #servicios{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .services{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line);}
-  .service{background:var(--panel); padding:2.4rem 2rem;}
-  .service .idx{font-family:'IBM Plex Mono',monospace; color:var(--amber); font-size:0.8rem;}
-  .service h3{font-family:'Fraunces',serif; font-size:1.25rem; margin:1rem 0 0.8rem; font-weight:600;}
-  .service p{color:var(--muted); font-size:0.92rem;}
+  /* HERO */
+  #inicio{min-height:92vh; display:flex; flex-direction:column; justify-content:center; padding-top:8rem;}
+  .badge{
+    display:inline-flex; align-items:center; gap:0.5rem; font-family:'IBM Plex Mono',monospace;
+    font-size:0.75rem; color:var(--teal); border:1px solid var(--teal); border-radius:20px;
+    padding:0.4rem 0.9rem; margin-bottom:2rem; width:fit-content;
+  }
+  .badge::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--teal); display:inline-block;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; letter-spacing:0.14em; color:var(--amber);
+    text-transform:uppercase; margin-bottom:1.4rem; display:flex; align-items:center; gap:0.7rem;
+  }
+  .eyebrow::before{content:""; width:26px; height:1px; background:var(--amber); display:inline-block;}
+  h1{font-family:'Fraunces',serif; font-weight:600; font-size:clamp(2.3rem,5.8vw,4.3rem); line-height:1.08; max-width:17ch; letter-spacing:-0.01em;}
+  h1 em{font-style:italic; color:var(--teal); font-weight:500;}
+  .hero-sub{max-width:56ch; color:var(--muted); font-size:1.06rem; margin-top:1.6rem;}
+  .hero-cta{display:flex; gap:1rem; margin-top:2.4rem; flex-wrap:wrap;}
+  .btn{padding:0.85rem 1.6rem; font-size:0.86rem; font-weight:600; border-radius:var(--radius); border:1px solid var(--line); transition:all .2s;}
+  .btn-primary{background:var(--amber); color:var(--ink); border-color:var(--amber);}
+  .btn-primary:hover{background:#f0bb74;}
+  .btn-ghost:hover{border-color:var(--paper);}
+
+  /* IMPACTO */
+  #impacto{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .impact-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:0;}
+  .impact-item{padding:0 2rem; border-right:1px solid var(--line);}
+  .impact-item:first-child{padding-left:0;}
+  .impact-item:last-child{border-right:none;}
+  .impact-item .num{font-family:'Fraunces',serif; font-size:2.6rem; color:var(--paper);}
+  .impact-item .label{font-size:0.85rem; color:var(--muted); margin-top:0.4rem;}
+
+  /* HABILIDADES */
+  .skills-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .skill-card{background:var(--ink); padding:2.2rem;}
+  .skill-card h3{font-family:'Fraunces',serif; font-size:1.2rem; margin-bottom:0.8rem;}
+  .skill-card p{color:var(--muted); font-size:0.9rem; margin-bottom:1.2rem;}
+  .tag-row{display:flex; flex-wrap:wrap; gap:0.5rem;}
+  .tag-row span{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--teal); border:1px solid var(--line); padding:0.25rem 0.6rem; border-radius:var(--radius);}
 
   /* PROYECTOS */
+  #proyectos{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
   .projects{display:flex; flex-direction:column; gap:1px; background:var(--line); border:1px solid var(--line);}
-  .project{
-    background:var(--ink); padding:2.4rem 2.2rem;
-    display:grid; grid-template-columns:0.9fr 2.4fr 1fr; gap:2rem; align-items:start;
-  }
-  .project .tag{
-    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--teal);
-    border:1px solid var(--teal); display:inline-block; padding:0.25rem 0.6rem;
-    border-radius:var(--radius); letter-spacing:0.05em;
-  }
-  .project h3{font-family:'Fraunces',serif; font-size:1.4rem; margin:0.9rem 0 0.7rem;}
-  .project p{color:var(--muted); font-size:0.93rem;}
-  .project .status{
-    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--muted);
-    text-align:right; align-self:center;
-  }
-  .project .status.live{color:var(--amber);}
+  .project{background:var(--panel); padding:2.4rem 2.2rem; display:grid; grid-template-columns:1fr 2.6fr 1fr; gap:2rem;}
+  .project .tag{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--teal); border:1px solid var(--teal); display:inline-block; padding:0.25rem 0.6rem; border-radius:var(--radius); width:fit-content;}
+  .project h3{font-family:'Fraunces',serif; font-size:1.35rem; margin:0.9rem 0 0.7rem;}
+  .project ul{margin-top:0.6rem;}
+  .project li{color:var(--muted); font-size:0.9rem; padding-left:1rem; position:relative; margin-bottom:0.4rem;}
+  .project li::before{content:"—"; position:absolute; left:0; color:var(--amber);}
+  .project .status{font-family:'IBM Plex Mono',monospace; font-size:0.72rem; color:var(--muted); text-align:right; align-self:start; padding-top:0.3rem;}
+  .project .status.live a{color:var(--amber);}
   .stack-tags{display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:1rem;}
-  .stack-tags span{
-    font-family:'IBM Plex Mono',monospace; font-size:0.7rem; color:var(--muted);
-    border:1px solid var(--line); padding:0.2rem 0.5rem; border-radius:var(--radius);
-  }
+  .stack-tags span{font-family:'IBM Plex Mono',monospace; font-size:0.7rem; color:var(--muted); border:1px solid var(--line); padding:0.2rem 0.5rem; border-radius:var(--radius);}
 
-  /* STACK */
-  #stack{background:var(--panel-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
-  .stack-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:2.5rem;}
-  .stack-col h4{
-    font-family:'IBM Plex Mono',monospace; font-size:0.75rem; color:var(--amber);
-    letter-spacing:0.08em; text-transform:uppercase; margin-bottom:1rem;
-  }
-  .stack-col ul{list-style:none;}
-  .stack-col li{color:var(--paper); font-size:0.95rem; padding:0.35rem 0; border-bottom:1px solid var(--line);}
+  /* EXPERIENCIA */
+  .timeline{display:flex; flex-direction:column; gap:0;}
+  .exp-item{display:grid; grid-template-columns:1fr 3fr; gap:2rem; padding:2.2rem 0; border-top:1px solid var(--line);}
+  .exp-item:last-child{border-bottom:1px solid var(--line);}
+  .exp-date{font-family:'IBM Plex Mono',monospace; font-size:0.8rem; color:var(--amber);}
+  .exp-role h3{font-family:'Fraunces',serif; font-size:1.25rem;}
+  .exp-role .company{color:var(--muted); font-size:0.9rem; margin:0.3rem 0 0.9rem;}
+  .exp-role ul li{color:var(--muted); font-size:0.9rem; padding-left:1rem; position:relative; margin-bottom:0.45rem;}
+  .exp-role ul li::before{content:"—"; position:absolute; left:0; color:var(--teal);}
 
-  /* CONTACT */
+  /* EDUCACION */
+  #educacion{background:var(--panel-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .edu-grid{display:grid; grid-template-columns:1fr 1fr; gap:2.5rem;}
+  .edu-card h3{font-family:'Fraunces',serif; font-size:1.2rem;}
+  .edu-card .school{color:var(--amber); font-size:0.88rem; margin:0.4rem 0;}
+  .edu-card .period{color:var(--muted); font-size:0.82rem; font-family:'IBM Plex Mono',monospace;}
+  .edu-card p.note{color:var(--muted); font-size:0.88rem; margin-top:0.6rem;}
+  .cert-list{margin-top:1.2rem;}
+  .cert-list li{display:flex; justify-content:space-between; padding:0.6rem 0; border-bottom:1px solid var(--line); font-size:0.9rem;}
+  .cert-list li span.year{color:var(--muted); font-family:'IBM Plex Mono',monospace; font-size:0.8rem;}
+
+  /* CONTACTO */
   #contacto{text-align:left;}
-  .contact-wrap{
-    display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:2rem;
-    border-top:1px solid var(--line); padding-top:3rem;
-  }
-  #contacto h2{font-family:'Fraunces',serif; font-size:clamp(2rem,4vw,3.2rem); max-width:14ch; font-weight:600;}
+  .contact-wrap{display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:2rem; border-top:1px solid var(--line); padding-top:3rem;}
+  #contacto h2{font-family:'Fraunces',serif; font-size:clamp(2rem,4vw,3.2rem); max-width:16ch; font-weight:600;}
   .contact-links{display:flex; flex-direction:column; gap:0.9rem;}
-  .contact-links a{font-size:1rem; font-weight:500; display:flex; align-items:center; gap:0.6rem;}
+  .contact-links a{font-size:1rem; font-weight:500;}
   .contact-links a:hover{color:var(--amber);}
 
-  footer{
-    padding:2rem 6vw; text-align:center; color:var(--muted); font-size:0.8rem;
-    border-top:1px solid var(--line);
-    font-family:'IBM Plex Mono',monospace;
-  }
+  footer{padding:2rem 6vw; text-align:center; color:var(--muted); font-size:0.8rem; border-top:1px solid var(--line); font-family:'IBM Plex Mono',monospace;}
 
   @media (max-width:900px){
-    .services{grid-template-columns:1fr;}
+    nav{display:none;}
+    .impact-grid{grid-template-columns:repeat(2,1fr); row-gap:1.6rem;}
+    .impact-item{border-right:none; padding:0;}
+    .skills-grid{grid-template-columns:1fr;}
     .project{grid-template-columns:1fr; gap:0.8rem;}
     .project .status{text-align:left;}
-    .stack-grid{grid-template-columns:repeat(2,1fr);}
-    .coverage-stats{grid-template-columns:repeat(2,1fr); row-gap:1.6rem;}
-    nav{display:none;}
+    .exp-item{grid-template-columns:1fr; gap:0.6rem;}
+    .edu-grid{grid-template-columns:1fr;}
   }
 </style>
 </head>
@@ -180,56 +151,67 @@
 <header>
   <div class="logo">Paula <span>Huertas</span></div>
   <nav>
-    <a href="#servicios">Servicios</a>
+    <a href="#inicio">Inicio</a>
+    <a href="#impacto">Impacto</a>
+    <a href="#habilidades">Habilidades</a>
     <a href="#proyectos">Proyectos</a>
-    <a href="#stack">Stack</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#educacion">Educación</a>
     <a href="#contacto">Contacto</a>
   </nav>
+  <div class="header-links">
+    <a href="https://linkedin.com/in/paulaximenahuertas" target="_blank">LinkedIn</a>
+    <a href="https://github.com/PaulaHuertas1" target="_blank">GitHub</a>
+  </div>
 </header>
 
-<section class="hero">
+<section id="inicio">
   <div class="max">
+    <div class="badge">Abierta a nuevas oportunidades</div>
     <div class="eyebrow">Analítica comercial · Business Intelligence</div>
-    <h1>Convierto datos comerciales dispersos en <em>decisiones</em> que mueve un equipo de ventas.</h1>
+    <h1>Transformo datos comerciales en <em>decisiones</em> que impulsan el crecimiento del negocio.</h1>
     <p class="hero-sub">
       Diseño dashboards, automatizo reportes y segmento clientes para que gerencia y equipos comerciales
-      sepan exactamente dónde enfocar el esfuerzo. Power BI · Python · SQL · Power Query.
+      sepan exactamente dónde enfocar el esfuerzo. Power BI · Python · SQL · Power Query · Bogotá, Colombia.
     </p>
     <div class="hero-cta">
       <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
-      <a href="#contacto" class="btn btn-ghost">Hablemos de tu proyecto</a>
-    </div>
-
-    <div class="coverage-stats">
-      <div class="stat"><div class="num mono">2+</div><div class="label">años en analítica comercial &amp; BI</div></div>
-      <div class="stat"><div class="num mono">B2B</div><div class="label">sector farma &amp; sourcing</div></div>
-      <div class="stat"><div class="num mono">SFE</div><div class="label">sales force effectiveness</div></div>
-      <div class="stat"><div class="num mono">B2</div><div class="label">inglés profesional</div></div>
+      <a href="https://linkedin.com/in/paulaximenahuertas" target="_blank" class="btn btn-ghost">LinkedIn</a>
+      <a href="#contacto" class="btn btn-ghost">Hablemos</a>
     </div>
   </div>
 </section>
 
-<section id="servicios">
+<section id="impacto">
   <div class="max">
-    <div class="sec-head">
-      <span class="sec-tag">01 — SERVICIOS</span>
-      <h2>En qué te puedo ayudar</h2>
+    <div class="sec-head"><span class="sec-tag">01 — PERFIL</span><h2>En números</h2></div>
+    <div class="impact-grid">
+      <div class="impact-item"><div class="num mono">2+</div><div class="label">años en analítica comercial &amp; BI</div></div>
+      <div class="impact-item"><div class="num mono">B2B</div><div class="label">industria farmacéutica &amp; sourcing</div></div>
+      <div class="impact-item"><div class="num mono">SFE</div><div class="label">sales force effectiveness &amp; CRM</div></div>
+      <div class="impact-item"><div class="num mono">B2</div><div class="label">inglés profesional</div></div>
     </div>
-    <div class="services">
-      <div class="service">
-        <div class="idx">SFE</div>
-        <h3>Dashboards de efectividad comercial</h3>
-        <p>Cobertura, productividad y cumplimiento de meta por rep o territorio, en Power BI, listos para que gerencia decida sin pedir explicaciones.</p>
+  </div>
+</section>
+
+<section id="habilidades">
+  <div class="max">
+    <div class="sec-head"><span class="sec-tag">02 — HABILIDADES</span><h2>Cómo trabajo</h2></div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Análisis &amp; visualización</h3>
+        <p>Construcción de dashboards e insights accionables para audiencias gerenciales.</p>
+        <div class="tag-row"><span>Power BI</span><span>Power Query</span><span>Power Pivot / DAX</span><span>Excel avanzado</span><span>Python</span><span>SQL</span><span>Snowflake</span></div>
       </div>
-      <div class="service">
-        <div class="idx">ETL</div>
-        <h3>Automatización de reportes</h3>
-        <p>Elimino el Excel manual de cada semana con procesos en Power Query y Python que consolidan tus fuentes automáticamente.</p>
+      <div class="skill-card">
+        <h3>Efectividad comercial</h3>
+        <p>Análisis de desempeño de fuerza de ventas, cobertura, targeting y gestión de CRM.</p>
+        <div class="tag-row"><span>CRM</span><span>Sales Force Effectiveness</span><span>KPIs</span><span>Segmentación</span><span>Planificación comercial</span></div>
       </div>
-      <div class="service">
-        <div class="idx">SEG</div>
-        <h3>Segmentación y targeting</h3>
-        <p>Identifico qué clientes o cuentas priorizar, con criterios claros de valor, comportamiento y potencial de crecimiento.</p>
+      <div class="skill-card">
+        <h3>Gestión &amp; procesos</h3>
+        <p>Liderazgo de proyectos de mejora de procesos comerciales con múltiples stakeholders.</p>
+        <div class="tag-row"><span>Gestión de proyectos</span><span>Mejora de procesos</span><span>Stakeholders</span><span>Jira</span></div>
       </div>
     </div>
   </div>
@@ -237,17 +219,18 @@
 
 <section id="proyectos">
   <div class="max">
-    <div class="sec-head">
-      <span class="sec-tag">02 — CASOS</span>
-      <h2>Proyectos</h2>
-    </div>
-
+    <div class="sec-head"><span class="sec-tag">03 — CASOS</span><h2>Proyectos</h2></div>
     <div class="projects">
+
       <div class="project">
         <span class="tag">Power BI</span>
         <div>
           <h3>Dashboard de Sales Force Effectiveness</h3>
-          <p>Análisis de cobertura, frecuencia de visita y productividad por territorio comercial, con recomendaciones de redistribución de cuentas entre reps.</p>
+          <ul>
+            <li>Análisis de cobertura, productividad y ranking de vendedores por territorio.</li>
+            <li>Identificación de concentración de cartera y riesgo de dependencia de pocos clientes.</li>
+            <li>Recomendaciones de redistribución de cuentas entre representantes.</li>
+          </ul>
           <div class="stack-tags"><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
         </div>
         <div class="status">EN CONSTRUCCIÓN</div>
@@ -257,7 +240,10 @@
         <span class="tag">Python + SQL</span>
         <div>
           <h3>Segmentación y targeting de clientes B2B</h3>
-          <p>Segmentación de cuentas por valor y comportamiento para priorizar esfuerzo comercial, con tablero de recomendaciones por segmento.</p>
+          <ul>
+            <li>Segmentación de cuentas por valor y comportamiento de compra.</li>
+            <li>Priorización de esfuerzo comercial por segmento.</li>
+          </ul>
           <div class="stack-tags"><span>Python</span><span>Pandas</span><span>SQL</span></div>
         </div>
         <div class="status">EN CONSTRUCCIÓN</div>
@@ -267,37 +253,73 @@
         <span class="tag">Automatización</span>
         <div>
           <h3>Pipeline ETL de consolidación de reportes</h3>
-          <p>Automatización de la carga y limpieza de datos desde múltiples fuentes, reduciendo horas de trabajo manual a minutos.</p>
+          <ul>
+            <li>Automatización de carga y limpieza de datos desde múltiples fuentes.</li>
+            <li>Reducción de horas de trabajo manual a minutos.</li>
+          </ul>
           <div class="stack-tags"><span>Power Query</span><span>Python</span></div>
         </div>
         <div class="status">EN CONSTRUCCIÓN</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="max">
+    <div class="sec-head"><span class="sec-tag">04 — TRAYECTORIA</span><h2>Experiencia</h2></div>
+    <div class="timeline">
+      <div class="exp-item">
+        <div class="exp-date">Abril 2025 — Presente</div>
+        <div class="exp-role">
+          <h3>Analista Comercial — Data Analytics &amp; Sales Force Effectiveness</h3>
+          <div class="company">Boehringer Ingelheim · Bogotá, Colombia</div>
+          <ul>
+            <li>Análisis de desempeño comercial (KPIs, productividad, cobertura, segmentación y targeting) para decisiones estratégicas.</li>
+            <li>Desarrollo de dashboards en Power BI para equipos comerciales y liderazgo gerencial.</li>
+            <li>Automatización de procesos ETL en Power Query, reduciendo tiempos operativos.</li>
+            <li>Scripts en Python para automatizar análisis e identificación geográfica de clientes.</li>
+            <li>Storytelling con datos ante audiencias gerenciales para asegurar la correcta toma de decisiones.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">Enero 2024 — Marzo 2025</div>
+        <div class="exp-role">
+          <h3>Analista &amp; Practicante de Sourcing</h3>
+          <div class="company">Boehringer Ingelheim · Bogotá, Colombia</div>
+          <ul>
+            <li>Dashboards en Power BI para seguimiento de KPIs de proveedores.</li>
+            <li>Automatización de carga y transformación de datos (ETL) con Power Query.</li>
+            <li>Liderazgo de proyectos regionales y locales, coordinando equipos y objetivos.</li>
+            <li>Gestión de relaciones con proveedores en español e inglés.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="stack">
+<section id="educacion">
   <div class="max">
-    <div class="sec-head">
-      <span class="sec-tag">03 — STACK</span>
-      <h2>Herramientas</h2>
-    </div>
-    <div class="stack-grid">
-      <div class="stack-col">
-        <h4>Datos &amp; BI</h4>
-        <ul><li>Power BI</li><li>Power Query (ETL)</li><li>Power Pivot / DAX</li><li>Excel avanzado</li></ul>
+    <div class="sec-head"><span class="sec-tag">05 — FORMACIÓN</span><h2>Educación</h2></div>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <h3>Pregrado en Administración de Empresas</h3>
+        <div class="school">Universidad Externado de Colombia</div>
+        <div class="period">enero 2020 — junio 2024</div>
+        <p class="note">Énfasis en Negocios Internacionales y Analítica de Negocios.</p>
       </div>
-      <div class="stack-col">
-        <h4>Programación</h4>
-        <ul><li>Python</li><li>SQL</li><li>Snowflake</li></ul>
-      </div>
-      <div class="stack-col">
-        <h4>Comercial</h4>
-        <ul><li>CRM</li><li>Sales Force Effectiveness</li><li>Segmentación &amp; targeting</li></ul>
-      </div>
-      <div class="stack-col">
-        <h4>Gestión</h4>
-        <ul><li>Gestión de proyectos</li><li>Mejora de procesos</li><li>Jira</li></ul>
+      <div class="edu-card">
+        <h3>Certificaciones</h3>
+        <ul class="cert-list">
+          <li><span>Análisis en Excel: Power Pivot, DAX y Power Query</span><span class="year">2026</span></li>
+          <li><span>SQL</span><span class="year">2026</span></li>
+          <li><span>Power BI — Análisis de datos y BI</span><span class="year">2025</span></li>
+          <li><span>Excel Avanzado</span><span class="year">2023</span></li>
+          <li><span>Liderazgo — Mujeres Rompiendo Barreras</span><span class="year">2021</span></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -308,17 +330,15 @@
     <div class="contact-wrap">
       <h2>Hablemos de tu equipo comercial y tus datos.</h2>
       <div class="contact-links">
-        <a href="mailto:p1011huertas@gmail.com">→ p1011huertas@gmail.com</a>
-        <a href="https://linkedin.com/in/paulaximenahuertas" target="_blank">→ LinkedIn</a>
-        <a href="#" target="_blank">→ GitHub</a>
+        <a href="mailto:p1011huertas@gmail.com">✉ p1011huertas@gmail.com</a>
+        <a href="https://linkedin.com/in/paulaximenahuertas" target="_blank">💼 LinkedIn</a>
+        <a href="https://github.com/PaulaHuertas1" target="_blank">⌥ GitHub</a>
       </div>
     </div>
   </div>
 </section>
 
-<footer>
-  Bogotá, Colombia — Paula Huertas © 2026
-</footer>
+<footer>Bogotá, Colombia — Paula Huertas © 2026</footer>
 
 </body>
 </html>
